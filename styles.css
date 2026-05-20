@@ -1,15 +1,15 @@
 :root {
   color-scheme: light;
-  --ink: #171412;
-  --muted: #6d625c;
-  --line: #e4dbd3;
-  --paper: #faf7f2;
-  --soft: #f0e8df;
-  --cream: #fffaf3;
-  --accent: #9b3f2f;
-  --accent-dark: #6f2d23;
-  --gold: #c69a56;
-  --shadow: 0 24px 70px rgba(38, 28, 22, 0.18);
+  --ink: #0d0d0d;
+  --muted: #666a70;
+  --line: #d8dce1;
+  --paper: #f5f6f7;
+  --soft: #eceff2;
+  --cream: #ffffff;
+  --accent: #202326;
+  --accent-dark: #000000;
+  --metal: #b8bec6;
+  --shadow: 0 24px 70px rgba(0, 0, 0, 0.16);
   font-family:
     Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
     sans-serif;
@@ -50,8 +50,8 @@ img {
   align-items: center;
   gap: 24px;
   padding: 18px clamp(18px, 4vw, 54px);
-  background: rgba(250, 247, 242, 0.86);
-  border-bottom: 1px solid rgba(23, 20, 18, 0.08);
+  background: rgba(255, 255, 255, 0.9);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
   backdrop-filter: blur(18px);
 }
 
@@ -146,7 +146,7 @@ img {
   align-items: center;
   justify-content: center;
   gap: clamp(16px, 3vw, 38px);
-  color: #3e3732;
+  color: #272a2e;
   font-size: 14px;
   font-weight: 700;
 }
@@ -185,8 +185,8 @@ img {
 
 .hero-overlay {
   background:
-    linear-gradient(90deg, rgba(18, 13, 10, 0.84), rgba(18, 13, 10, 0.38) 48%, rgba(18, 13, 10, 0.08)),
-    linear-gradient(0deg, rgba(18, 13, 10, 0.38), rgba(18, 13, 10, 0));
+    linear-gradient(90deg, rgba(0, 0, 0, 0.88), rgba(10, 11, 12, 0.48) 50%, rgba(10, 11, 12, 0.12)),
+    linear-gradient(0deg, rgba(0, 0, 0, 0.42), rgba(0, 0, 0, 0));
 }
 
 .hero-content {
@@ -199,7 +199,7 @@ img {
 .section-kicker {
   display: inline-flex;
   align-items: center;
-  color: var(--gold);
+  color: #aeb4bc;
   font-size: 12px;
   font-weight: 900;
   letter-spacing: 0.12em;
@@ -218,7 +218,7 @@ img {
 .hero-copy {
   width: min(610px, 100%);
   margin: 0 0 32px;
-  color: rgba(255, 250, 243, 0.88);
+  color: rgba(255, 255, 255, 0.88);
   font-size: clamp(18px, 2.2vw, 23px);
   line-height: 1.45;
 }
@@ -253,11 +253,11 @@ img {
 .btn.primary {
   background: var(--accent);
   color: white;
-  box-shadow: 0 18px 44px rgba(111, 45, 35, 0.32);
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.28);
 }
 
 .btn.secondary {
-  border: 1px solid rgba(255, 250, 243, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.74);
   color: var(--cream);
 }
 
@@ -271,10 +271,10 @@ img {
 }
 
 .trust-row span {
-  border: 1px solid rgba(255, 250, 243, 0.28);
+  border: 1px solid rgba(255, 255, 255, 0.3);
   border-radius: 999px;
   padding: 10px 14px;
-  color: rgba(255, 250, 243, 0.88);
+  color: rgba(255, 255, 255, 0.88);
   font-size: 13px;
   font-weight: 800;
   backdrop-filter: blur(10px);
@@ -321,7 +321,7 @@ img {
   position: absolute;
   inset: 0;
   content: "";
-  border: 1px solid rgba(255, 250, 243, 0.24);
+  border: 1px solid rgba(255, 255, 255, 0.24);
   pointer-events: none;
 }
 
@@ -435,7 +435,7 @@ img {
 }
 
 .service-list div {
-  border-top: 1px solid rgba(255, 250, 243, 0.16);
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
   padding-top: 20px;
 }
 
@@ -444,7 +444,7 @@ img {
 }
 
 .service-list p {
-  color: rgba(255, 250, 243, 0.72);
+  color: rgba(255, 255, 255, 0.72);
 }
 
 .proof {
@@ -539,13 +539,13 @@ img {
 
 .treatment-grid p {
   margin: 0;
-  color: rgba(255, 250, 243, 0.7);
+  color: rgba(255, 255, 255, 0.7);
   line-height: 1.55;
 }
 
 .treatment-grid a {
   margin-top: 26px;
-  color: var(--gold);
+  color: var(--metal);
   font-weight: 900;
 }
 
@@ -602,7 +602,7 @@ dd {
 .footer span {
   display: block;
   margin-top: 6px;
-  color: rgba(255, 250, 243, 0.58);
+  color: rgba(255, 255, 255, 0.58);
 }
 
 .footer a {
@@ -622,7 +622,7 @@ dd {
   padding: 0 20px;
   background: var(--accent);
   color: white;
-  box-shadow: 0 16px 40px rgba(111, 45, 35, 0.36);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.34);
   font-weight: 900;
 }
 
@@ -642,8 +642,8 @@ dd {
 
   .hero-overlay {
     background:
-      linear-gradient(0deg, rgba(18, 13, 10, 0.88), rgba(18, 13, 10, 0.36)),
-      linear-gradient(90deg, rgba(18, 13, 10, 0.42), rgba(18, 13, 10, 0.1));
+      linear-gradient(0deg, rgba(0, 0, 0, 0.9), rgba(10, 11, 12, 0.42)),
+      linear-gradient(90deg, rgba(0, 0, 0, 0.46), rgba(0, 0, 0, 0.12));
   }
 
   .quick-book,
