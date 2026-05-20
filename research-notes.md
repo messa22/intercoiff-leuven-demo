@@ -34,7 +34,8 @@ Zeg tijdens de afspraak:
 
 - Bizique toont links naar Facebook en Instagram, maar die verwijzen naar Shoppen in Leuven en lijken niet naar een duidelijke eigen Inter-coiff pagina te gaan.
 - Fresha toont twee afbeeldingen bij Inter-coiff, maar de URL wijst naar een Fresha placeholder-afbeelding voor hair salons. Die moet niet als echte salonfoto worden gepresenteerd.
-- Gebruik voor de demo dus beter stijlvolle placeholderbeelden. Vraag tijdens de afspraak naar echte salonfoto's, Google Business foto's of toestemming om nieuwe foto's te maken.
+- Via een publieke Google Business/Maps-bron is één echte Inter-coiff foto gevonden: de etalage met logo, barber-icoon, stoel en telefoonnummer. Die is verwerkt als authentieke salonfoto in de demo.
+- Vraag tijdens de afspraak toestemming om deze foto definitief te gebruiken of vervang ze door nieuwe foto's van de zaak.
 
 ## Remote demo snel online zetten
 
@@ -60,3 +61,4 @@ Alternatief met Vercel:
 - Waze: https://www.waze.com/live-map/directions/belgium/flanders/leuven/inter-coiff-leuven?to=place.ChIJ4-Kgt9BgwUcRBZQgLpp8vMs
 - Bizique social links: https://www.bizique.be/inter-coiff-leuven_1g-016-23-95-55
 - Fresha listing: https://www.fresha.com/lvp/inter-coiff-leuven-rijschoolstraat-leuven-vwq2xx
+- Google Business photo mirrored by MUL House: https://lcmbelfortmulhouse.fr/intercoiff-leuven/
