@@ -63,16 +63,14 @@ img {
 }
 
 .brand-mark {
-  display: grid;
-  width: 42px;
-  height: 42px;
-  place-items: center;
+  position: relative;
+  display: block;
+  width: 48px;
+  height: 48px;
+  flex: 0 0 auto;
   border-radius: 50%;
   background: var(--ink);
-  color: var(--cream);
-  font-size: 14px;
-  font-weight: 800;
-  letter-spacing: 0;
+  overflow: hidden;
 }
 
 .brand strong,
@@ -86,6 +84,61 @@ img {
   color: var(--muted);
   font-size: 12px;
   text-transform: uppercase;
+}
+
+.hair-icon {
+  position: absolute;
+  left: 13px;
+  top: 8px;
+  width: 25px;
+  height: 20px;
+  background: var(--cream);
+  border-radius: 80% 20% 70% 30%;
+  transform: rotate(-8deg);
+}
+
+.hair-icon::before,
+.hair-icon::after {
+  position: absolute;
+  content: "";
+  background: var(--ink);
+}
+
+.hair-icon::before {
+  left: 13px;
+  top: 2px;
+  width: 12px;
+  height: 22px;
+  border-radius: 50%;
+}
+
+.hair-icon::after {
+  left: 0;
+  top: 12px;
+  width: 26px;
+  height: 12px;
+  border-radius: 0 0 50% 50%;
+}
+
+.beard-icon {
+  position: absolute;
+  left: 16px;
+  top: 26px;
+  width: 18px;
+  height: 14px;
+  background: var(--cream);
+  clip-path: polygon(0 0, 100% 0, 78% 72%, 50% 100%, 22% 72%);
+}
+
+.beard-icon::before {
+  position: absolute;
+  left: 6px;
+  top: -2px;
+  width: 6px;
+  height: 8px;
+  border-radius: 0 0 999px 999px;
+  background: var(--ink);
+  content: "";
 }
 
 .nav {
